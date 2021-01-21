@@ -14,6 +14,9 @@ forget anything.
 ## Non-functional
 * Capacity, the webbapplication should be able to handle at least 100 applicants and recuiters at the same time
 * Availability, the webbapplication should be reachable 95% of the time during the two week period and if the website crashes it shouldn´t take more than 30 min to restore it
+* Reliability, at most 1 out 100 sessions fails
+* Standards, the webbapplication should use REST, Linter
+* Usability, the developers will follow the [5E's](https://testkeis.wordpress.com/2008/07/14/5es-of-usability/)
 
 ## Functional
 * Logging, all the systems main events are logged
