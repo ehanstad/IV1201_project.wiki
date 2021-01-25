@@ -47,3 +47,17 @@ Since this project is carried out in a smaller team developing microservices see
 * Slower initial load.
 ## Decision
 Using CSR it's easier to make the UI user friendly, which is important for the application. Other than that, the group feels that when weighing the pros and cons against this assignment, the pros of CSR outweigh the cons.
+
+# Frameworks
+## Server
+### Vanilla node
+### Express
+### Django
+### Meteor
+Since the group has previous experience with express and there seems to be no outstanding advantage to any other framework in order to complete the application, the group has chosen to use express. 
+## Client
+### Vanilla JavaScript
+### Angular
+### Vue
+### React
+The group has previously worked in React and React has more than the capabilities needed to complete the application.
