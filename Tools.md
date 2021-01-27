@@ -4,8 +4,7 @@ the project, the list is not ordered by time.
 # Build tool
 Since the group has decided to work with express and javascript, the building tool that are used are npm.
 # Version control
-You are also required to use version control, and to integrate all
-code in a repository.
+The team will work in Github both for documenting decisions and the code handling.
 # Deployment
 Another requirement is to deploy the application on a cloud platform,
 you have to decide which.
