@@ -9,5 +9,4 @@ The team will work in Github both for documenting decisions and the code handlin
 Another requirement is to deploy the application on a cloud platform,
 you have to decide which.
 # IDE
-Will you all be using the same IDE? If yes, which? If not, will that create a
-problem when you submit to the same repository?
+All group members will use virtual studio code as the IDE, witch is adventage in case that it is a IDE all group memebers have work with before and if there would become any problems regarding the IDE the group members will be able to help each other out.
