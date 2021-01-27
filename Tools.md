@@ -21,3 +21,4 @@ The alternatives are endless and since the group has previous good experience wi
 All group members will use visual studio code as the IDE, witch is advantage in case that it is a IDE all group members have work with before and if there would become any problems regarding the IDE the group members will be able to help each other out.
 
 # CI/CD
+The are a lot of different companies that provide workflow handling however since the group already use Github for most of the project and cause it seems to be a straightforward solution the group has decided to use github actions for handling of continuous integration and continuous deployment.
