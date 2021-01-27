@@ -6,7 +6,11 @@ Since the group has decided to work with express and javascript, the building to
 # Version control
 The team will work in Github both for documenting decisions and the code handling.
 # Deployment
-Another requirement is to deploy the application on a cloud platform,
-you have to decide which.
+## Alternatives
+* Firebase
+* Amazon ECS
+* GKE
+* Heroku
+The alternatives are endless and since the group has previous good experience with Heroku and since the group has decided to use Heroku postgres the team decided to use Heroku as the deployment platform.
 # IDE
 All group members will use visual studio code as the IDE, witch is advantage in case that it is a IDE all group members have work with before and if there would become any problems regarding the IDE the group members will be able to help each other out.
