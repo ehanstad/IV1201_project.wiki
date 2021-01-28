@@ -22,3 +22,6 @@ All group members will use visual studio code as the IDE, witch is advantage in 
 
 # CI/CD
 The are a lot of different companies that provide workflow handling however since the group already use Github for most of the project and cause it seems to be a straightforward solution the group has decided to use github actions for handling of continuous integration and continuous deployment.
+
+# Test
+The group has decided to use Jest as testing tool. Jest works for both Express and React.
