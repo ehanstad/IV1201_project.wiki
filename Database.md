@@ -9,3 +9,5 @@ The group identified that the application could be completed with either SQL or 
 * Free cloud storage options.
 * Since data being provided are already in SQL-structured
 * The data not SEMI-structured witch is an advantage using No-SQL
+
+To merge the old database data to the Heroku postgres the group will use Panda with the help of the following [guide](https://pythontic.com/pandas/serialization/postgresql).
