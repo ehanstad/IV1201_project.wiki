@@ -19,10 +19,9 @@ we will at least write down what must be done, in order not to
 forget anything.
 
 ### Non-functional
-* Capacity, the application should be able to handle at least 15000 applicants during a two week period
+* Capacity, the application should be able to handle at least 15000 applicants during a two week period.
 * Availability, the application should be reachable 95% of the time during the two week period and if the website crashes it shouldn't take more than 30 min to restore it
 * Reliability, at most 1 out 100 sessions fails
-* Standards, the application follows various standards regarding style and architecture.
 * Usability, the developers will follow the [5E's](https://testkeis.wordpress.com/2008/07/14/5es-of-usability/)
 * Security, the application should be secure.
 * Authentication, users will need to be authenticated to use some services.
