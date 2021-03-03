@@ -8,6 +8,11 @@ The decision handling process will adhere to the following steps and will be log
 * Step 2: Collect information regarding the decision
 * Step 3: Weigh alternatives and choose the optimal one
 
+## Work process
+The group develops the application iteratively. The group sits down 1-2 times a week and together identify what needs to be done next. Once that's decided, the work is delegated between the members in a way that seems fair in terms of workload.
+
+Each group member does their work in separate git branches, once a member feels they are done with their task, they issue a git pull request to the main branch. This will trigger the continuous integration process which performs some automatic checks on the code before anyone merges it into the main branch (Lint, Test and Build). It is up to each group member to also check that the application still works in Edge, Chrome, Firefox and safari before merging it into main. Once the application is merged into main it will be automatically deployed.
+
 ## Requirements
 It’s most likely best to be informal regarding requirements, but
 we will at least write down what must be done, in order not to
