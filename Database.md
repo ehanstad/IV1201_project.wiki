@@ -4,7 +4,7 @@ The group identified that the application could be completed with either relatio
 * Simpler migration since data being provided is already SQL-structured.
 
 ## Migration
-To merge the old database data to the Heroku PostgreSQL the group will use Panda with the help of the following [guide](https://pythontic.com/pandas/serialization/postgresql).
+To merge the old database data to the Heroku PostgreSQL the group will use Pandas with the help of the following [guide](https://pythontic.com/pandas/serialization/postgresql).
 
 ## Database requirements
 * The data in the old database should not be lost in the new database.
