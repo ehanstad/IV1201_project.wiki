@@ -44,3 +44,7 @@ Since this project is carried out in a smaller team developing microservices see
 * Slower initial load.
 ## Decision
 Using CSR it's easier to make the UI user friendly, which is important for the application. Other than that, the group feels that when weighing the pros and cons against this assignment, the pros of CSR outweigh the cons.
+
+# File stucture
+The files are devided in maps for frontend and backend, were all the react related code are in the frontend map and express are in the backend. The test files in both frontend and backend are collected in a map called '__test__'. 
+In the frontend all redux related files are in a map called redux, components are in the file the map components. 
