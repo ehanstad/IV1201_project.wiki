@@ -3,33 +3,33 @@ be very loosely and flexibly organized, with a minimum of formalities. That, how
 regarding the organization.
 
 # Decision handling
-The decision handling process will adhere to the following steps and will be logged on this github wiki page
+The decision handling process will adhere to the following steps and will be logged on this GitHub wiki page
 * Step 1: Identify the decision
 * Step 2: Collect information regarding the decision
 * Step 3: Weigh alternatives and choose the optimal one
 
 # Requirements
 It’s most likely best to be informal regarding requirements, but
-maybe you want to at least write down what must be done, in order not to
+we will at least write down what must be done, in order not to
 forget anything.
 
 ## Non-functional
-* Capacity, the webbapplication should be able to handle at least 100 applicants and recuiters at the same time
-* Availability, the webbapplication should be reachable 95% of the time during the two week period and if the website crashes it shouldn´t take more than 30 min to restore it
+* Capacity, the application should be able to handle at least 15000 applicants during a two week period
+* Availability, the application should be reachable 95% of the time during the two week period and if the website crashes it shouldn't take more than 30 min to restore it
 * Reliability, at most 1 out 100 sessions fails
-* Standards, the webbapplication should use REST, Linter
+* Standards, the application follows various standards regarding style and architecture.
 * Usability, the developers will follow the [5E's](https://testkeis.wordpress.com/2008/07/14/5es-of-usability/)
-* Security
-* Authentication
-* Authorization
-* Integrity and privacy
-* Logging, if a user fails to login 3 times in a row, it should be logged
+* Security, the application should be secure.
+* Authentication, users will need to be authenticated to use some services.
+* Authorization, there is a need for two levels of authorization for recruiters and applicants respectively.
+* Integrity and privacy, sensitive data will not be stored in plain text.
+* Logging, if a user fails to login 3 times in a row, it should be logged.
 
 ## Functional
 * Logging, all the systems main events are logged
 * Anything the company publishes on the internet must work well in the browsers: Edge, Firefox, Chrome and Safari
 * Create account, applicants should be able to create an account
-* Login, both applicants and recuiters should be able to login to the website
-* Apply for position, applicants should be able to apply for work at the amusment park
-* List applications, recuiters should be able to list and filter the applications in regards to following parameters: time period the applicant can work, application date, competence, name
-* Show application, 
+* Login, both applicants and recruiters should be able to login to the website
+* Apply for position, applicants should be able to apply for work at the amusement park
+* List applications, recruiters should be able to list and filter the applications in regards to following parameters: time period the applicant can work, application date, competence, name.
+* Show application, recruiters need to be able to view individual applications and optionally change the applications status.
