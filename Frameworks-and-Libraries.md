@@ -12,6 +12,9 @@ Storing plain text password is bad practice and could be a potential security an
 ### Database Communication
 The server will communicate with a PostgreSQL database, therefore the group has decided to use the **node-postgres**-client (**pg**). This library has functionality that the group desires, like connection pooling, promises/async queries, prepared statements and transactions.
 
+### Input Validation
+The server will validate and sanitize the user's input whenever the user is allowed to freely write. Main reason for this is to reduce the risk of different attacks, such as XSS and SQL-injection. The library used for server-side-validation and sanitization will be express-**validator**. Express-validator has plenty of useful methods to validate and sanitize input data.
+
 ## Client
 The group has previously worked in **React** and **React** has more than the capabilities needed to complete the application.
 
