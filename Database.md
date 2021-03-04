@@ -4,7 +4,7 @@ The group identified that the application could be completed with either relatio
 * Simpler migration since data being provided is already SQL-structured.
 
 ## Migration
-To merge the old database data to the Heroku PostgreSQL the group will use Pandas with the help of the following [guide](https://pythontic.com/pandas/serialization/postgresql).
+To merge the old database data to the Heroku PostgreSQL the group will write a Python script using the libraries SQLAlchemy, Pandas and Psycopg. The plan is to connect to the old database with SQLAlchemy and copy the content to Pandas DataFrames. Then connect to the new database and insert the DataFrames to the appropriate tables. This strategy was developed with the help of the following [guide](https://pythontic.com/pandas/serialization/postgresql).
 
 ## Database requirements
 * The data in the old database should not be lost in the new database.
