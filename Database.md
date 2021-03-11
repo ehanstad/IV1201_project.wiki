@@ -9,9 +9,9 @@ To merge the old database data to the Heroku PostgreSQL the group will write a P
 ## Incomplete user accounts
 The group has identified two types of incomplete user accounts in the old database. The first type is users lacking social security number and email. The second type is users lacking username and password.
 
-For the first type users will be redirected to page when they login where they'll be forced to update their profile in order to continue to the rest of the application.
+For the first type, users will on login be redirected to page where they'll be forced to update their profile in order to continue to the rest of the application.
 
-For the second type there will be an option for users to request to update their account by entering their email. The server will then send a link to the email with a unique link which will expire after a certain amount of time. The user will be able to use the link in order to update their account. This will be done using tokens.
+For the second type there will be an option for users to request to update their account by entering their email. The server will then send a link to the email of the user. The link will contain a unique token which will expire after a certain amount of time. The user will be able to use the link in order to update their account.
 
 ## Database requirements
 * The data in the old database should not be lost in the new database.
